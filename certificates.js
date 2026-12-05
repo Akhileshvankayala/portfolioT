@@ -25,6 +25,7 @@
     'gdsc vogue ai participation certificate.png',
     'infosys excel 2016 course.pdf',
     'Introduction_to_Cybersecurity_certificate_24eg105g54-anurag-edu-in_c63ba4a8-7e5c-4632-bc66-0ed716678709.pdf',
+    'JuniorCybersecurityAnalystUpdate20261205-20-er4sn0.pdf',
     'NPTEL certificate Data Structures And Algorithms and also programming Using Python.pdf',
     'prompt-design-in-vertex-ai-skill-badge.png',
     'Python_Essentials_1_certificate_24eg105g54-anurag-edu-in_c5170ec8-cca8-41b3-b57a-47758b005df9 (1).pdf',
@@ -78,6 +79,7 @@
     var title = file.split('/').pop().replace(/\.[^.]+$/, '');
     title = title.replace(/^24eg105g54-/i, '');
     title = title.replace(/^Python_Essentials_(\d+)_certificate_24eg105g54.*$/i, 'Python Essentials $1');
+    title = title.replace(/^JuniorCybersecurityAnalystUpdate.*$/i, 'Junior Cybersecurity Analyst');
     title = title.replace(/^(Cyber_Threat_Management|Introduction_to_Cybersecurity)_certificate_24eg105g54.*$/i, '$1');
     title = title.replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
     return title;
@@ -90,6 +92,7 @@
     if (file.indexOf('iee/') === 0) return 'IEEE';
     if (name.indexOf('microsoft learn') !== -1 || name.indexOf('copilot') !== -1) return 'Microsoft Learn';
     if (name.indexOf('nptel') !== -1) return 'NPTEL';
+    if (name.indexOf('juniorcybersecurityanalyst') !== -1) return 'Cisco Networking Academy';
     if (name.indexOf('cyber_threat_management') !== -1 || name.indexOf('introduction_to_cybersecurity') !== -1) return 'Cisco Networking Academy';
     if (name.indexOf('cisco') !== -1 || name.indexOf('python_essentials') !== -1) return 'Cisco';
     if (/mongodb|24eg105g54-/i.test(file)) return 'MongoDB';
